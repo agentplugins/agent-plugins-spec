@@ -41,8 +41,6 @@ The **Technical Steering Committee (TSC)** consists of all Core Maintainers toge
 
 The current list of Core Maintainers and the Lead Core Maintainer shall be recorded in the Project’s MAINTAINERS file. The TSC may define alternative methods for selecting or rotating voting members, provided such methods are publicly documented.
 
-TSC meetings are open and may be conducted electronically or in person.
-
 ---
 
 ## 3. Roles and Promotion
@@ -128,7 +126,7 @@ The Project operates openly, transparently, and collaboratively.
 
 No individual or organization may be excluded except for failure to follow documented rules applied fairly to all.
 
-All proposals, decisions, and technical discussions shall be publicly accessible.
+The output of all Project discussions, proposals, timelines, decisions, and status should be made open and easily visible to all.
 
 ---
 
@@ -141,13 +139,15 @@ Unless otherwise approved by the TSC:
 - Specification text and documentation are licensed under **Creative Commons Attribution 4.0 (CC-BY-4.0)**
 - Code is licensed under the **Apache 2.0 License**
 
+New code contributions must include a [Developer Certificate of Origin](https://developercertificate.org/) sign-off.
+
 The TSC may approve alternative licenses for specific Project materials by a two-thirds vote.
 
 ---
 
-## 10. Project Assets and Trademarks
+## 10. General Project Policies
 
-The name **Agent Plugins**, associated logos, domains, and GitHub organizations are held in trust for the Project by a neutral entity designated by the TSC.
+Agent Plugins is a series of LF Projects, LLC. Policies applicable to the Project and its participants, including trademark usage guidelines, are located at https://lfprojects.org/policies/.
 
 No single vendor may claim exclusive ownership or control of Project identity or infrastructure.
 
@@ -155,4 +155,4 @@ No single vendor may claim exclusive ownership or control of Project identity or
 
 ## 11. Amendments
 
-This Charter may be amended by a two-thirds vote of the entire TSC.
+This Charter may be amended by a two-thirds vote of the entire TSC and is subject to approval by LF Projects, LLC.
