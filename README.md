@@ -1,12 +1,12 @@
 # Agent Plugins
 
-Agent Plugins is an open, vendor-neutral standard for packaging reusable components that extend AI agents into distributable plugins. The published 1.0 specification defines a portable package format for Agent Skills and MCP servers; the 1.1.0 working draft adds portable hooks.
+Agent Plugins is an open, vendor-neutral standard for packaging reusable components that extend AI agents into distributable plugins. The specification defines a portable package format for Agent Skills, MCP servers, and hooks.
 
 This README is a non-normative introduction. The versioned specification defines the portable contract.
 
 ## Status
 
-Agent Plugins Specification 1.0.0 is the current published release. Agent Plugins Specification 1.1.0 is a working draft.
+Agent Plugins Specification 1.1.0 is the current published release.
 
 ## Quick Start
 
@@ -24,7 +24,7 @@ In `plugin.json`:
 
 ```json
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "hello-plugin"
 }
 ```
@@ -46,7 +46,7 @@ A client that supports skills can load the plugin by reading `plugin.json` and d
 
 - [Agent Plugins Specification 1.0.0](./spec/1.0.0.md)
 - [1.0.0 schemas](./schemas/1.0.0/)
-- [Agent Plugins Specification 1.1.0 (working draft)](./spec/1.1.0.md)
+- [Agent Plugins Specification 1.1.0](./spec/1.1.0.md)
 - [1.1.0 schemas](./schemas/1.1.0/)
 - [Technical Charter](./GOVERNANCE.md)
 - [Future considerations](./FUTURE_CONSIDERATIONS.md)
